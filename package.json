@@ -1,0 +1,36 @@
+{
+  "name": "derevya-site",
+  "version": "1.0.0",
+  "description": "Лендинг эко-инициативы «ДеревьЯ» для покупки саженцев, корпоративного шефства и социальных программ.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "build": "echo \"Static build not required. Use start to run server.\""
+  },
+  "keywords": [
+    "eco",
+    "forest",
+    "landing",
+    "node",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-handlebars": "^7.1.3",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.0.2",
+    "morgan": "^1.10.0",
+    "nodemailer": "^6.9.12",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+  
+}
+

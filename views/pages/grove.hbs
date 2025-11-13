@@ -1,0 +1,81 @@
+<section class="page-hero page-hero--grove">
+  <div class="container">
+    <h1>{{grove.title}}</h1>
+    {{#each grove.description}}
+      <p>{{this}}</p>
+    {{/each}}
+    <a class="button" href="#grove-form">{{grove.cta.label}}</a>
+  </div>
+</section>
+
+<section class="grove-promise">
+  <div class="container">
+    <h2>Что мы обещаем семьям</h2>
+    <ul>
+      {{#each grove.promise}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  </div>
+</section>
+
+<section class="stories">
+  <div class="container">
+    <h2>Истории семей</h2>
+    <div class="story-grid">
+      {{#each groveStories}}
+        <article class="story-card">
+          <img src="{{this.image}}" alt="{{this.title}}" class="story-card__image" />
+          <div class="story-card__body">
+            <span class="story-card__tag">{{this.city}} · {{this.year}}</span>
+            <h3>{{this.title}}</h3>
+            <p>{{this.description}}</p>
+            {{#if this.video}}
+              <a class="story-card__link" href="{{this.video}}" target="_blank" rel="noopener">Смотреть видео</a>
+            {{/if}}
+          </div>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="grove-form" id="grove-form">
+  <div class="container grove-form__container">
+    <div>
+      <h2>Подать заявку в Рощу славы</h2>
+      <p>Заполните форму. Куратор свяжется, чтобы согласовать дату и помочь с организацией поездки.</p>
+    </div>
+    <form data-form="grove" novalidate>
+      <div class="form-row">
+        <label for="familyName">Имя семьи</label>
+        <input type="text" id="familyName" name="familyName" placeholder="Фамилия или имя семьи" required />
+      </div>
+      <div class="form-row">
+        <label for="grove-contact">Контактное лицо</label>
+        <input type="text" id="grove-contact" name="contact" placeholder="Имя, кем приходится" required />
+      </div>
+      <div class="form-row">
+        <label for="grove-phone">Телефон</label>
+        <input type="tel" id="grove-phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+      </div>
+      <div class="form-row">
+        <label for="grove-email">Email</label>
+        <input type="email" id="grove-email" name="email" placeholder="family@example.ru" required />
+      </div>
+      <div class="form-row">
+        <label for="grove-story">История семьи</label>
+        <textarea
+          id="grove-story"
+          name="story"
+          rows="5"
+          placeholder="Расскажите о защитнике, чем важна для вас посадка"
+          required
+        ></textarea>
+      </div>
+      <button class="button button--primary" type="submit">Отправить заявку</button>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+

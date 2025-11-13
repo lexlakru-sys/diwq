@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты проекта «ДеревьЯ»</title>
+    <meta
+      name="description"
+      content="Свяжитесь с нами, чтобы организовать посадку, стать партнёром или получить консультацию."
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__container">
+        <a class="site-header__logo" href="index.html">ДеревьЯ</a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false">
+            <span>Меню</span>
+          </button>
+          <ul class="site-nav__list" data-nav-list>
+            <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="dla-kompaniy.html">Для компаний</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="istorii.html">Истории / Кейсы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="rosha-slavy.html">Роща славы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__cta" href="index.html#participation">Выбрать посадку</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Контакты</h1>
+          <p>Свяжитесь с нами, чтобы организовать посадку, стать партнёром или получить консультацию.</p>
+        </div>
+      </section>
+
+      <section class="contacts">
+        <div class="container contacts__grid">
+          <div class="contacts__details">
+            <h2>Головной офис</h2>
+            <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+            <p><strong>Email:</strong> <a href="mailto:hello@derevya.ru">hello@derevya.ru</a></p>
+            <p><strong>График:</strong> Пн–Пт 10:00–19:00 (Мск)</p>
+          </div>
+          <div class="contacts__offices">
+            <h2>Локальные команды</h2>
+            <ul>
+              <li>
+                <h3>Москва</h3>
+                <p>ул. Большая Никитская, 22</p>
+                <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                <p><a href="mailto:moscow@derevya.ru">moscow@derevya.ru</a></p>
+              </li>
+              <li>
+                <h3>Санкт-Петербург</h3>
+                <p>Литейный проспект, 48</p>
+                <p><a href="tel:+78127654321">+7 (812) 765-43-21</a></p>
+                <p><a href="mailto:spb@derevya.ru">spb@derevya.ru</a></p>
+              </li>
+            </ul>
+          </div>
+          <div class="contacts__form">
+            <h2>Обратная связь</h2>
+            <form data-form="individual" novalidate>
+              <div class="form-row">
+                <label for="feedback-name">Имя</label>
+                <input type="text" id="feedback-name" name="name" required />
+              </div>
+              <div class="form-row">
+                <label for="feedback-phone">Телефон</label>
+                <input type="tel" id="feedback-phone" name="phone" required />
+              </div>
+              <div class="form-row">
+                <label for="feedback-email">Email</label>
+                <input type="email" id="feedback-email" name="email" required />
+              </div>
+              <div class="form-row">
+                <label for="feedback-city">Город</label>
+                <select id="feedback-city" name="city">
+                  <option value="Москва">Москва</option>
+                  <option value="Санкт-Петербург">Санкт-Петербург</option>
+                  <option value="Казань">Казань</option>
+                  <option value="Екатеринбург">Екатеринбург</option>
+                  <option value="Новосибирск">Новосибирск</option>
+                  <option value="Краснодар">Краснодар</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="feedback-comment">Сообщение</label>
+                <textarea id="feedback-comment" name="comment" rows="4"></textarea>
+              </div>
+              <input type="hidden" name="format" value="feedback" />
+              <input type="hidden" name="seedlings" value="1" />
+              <input type="hidden" name="totalAmount" value="0" />
+              <button class="button button--primary" type="submit">Отправить</button>
+              <p class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="site-footer__logo" href="index.html">ДеревьЯ</a>
+          <p class="site-footer__description">Проект живых посадок леса, ритуалов и Рощи славы.</p>
+          <p class="site-footer__copy">© 2025 ДеревьЯ</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Контакты</h3>
+          <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@derevya.ru">hello@derevya.ru</a></p>
+          <p><strong>График:</strong> Пн–Пт 10:00–19:00 (Мск)</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Навигация</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="dla-kompaniy.html">Для компаний</a></li>
+            <li><a href="istorii.html">Истории / Кейсы</a></li>
+            <li><a href="rosha-slavy.html">Роща славы</a></li>
+            <li><a href="kontakty.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Мы в соцсетях</h3>
+          <ul class="site-footer__social">
+            <li><a href="https://vk.com" target="_blank" rel="noopener">VK</a></li>
+            <li><a href="https://t.me" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+          <a class="site-footer__policy" href="#">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" type="module"></script>
+  </body>
+</html>
+

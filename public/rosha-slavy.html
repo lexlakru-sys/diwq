@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Роща славы — живой мемориал</title>
+    <meta
+      name="description"
+      content="Посадка деревьев в честь семьи защитника. Живой символ памяти, место силы для детей и близких."
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__container">
+        <a class="site-header__logo" href="index.html">ДеревьЯ</a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false">
+            <span>Меню</span>
+          </button>
+          <ul class="site-nav__list" data-nav-list>
+            <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="dla-kompaniy.html">Для компаний</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="istorii.html">Истории / Кейсы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="rosha-slavy.html">Роща славы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__cta" href="index.html#participation">Выбрать посадку</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero--grove">
+        <div class="container">
+          <h1>Роща славы — дерево, которое держит память</h1>
+          <p>Когда отец на фронте или его уже нет, слова не помогают. Нужен символ, опора.</p>
+          <p>Роща славы — место, где семьи сажают деревья в честь своих защитников, дают имена, приходят и возвращаются.</p>
+          <a class="button" href="#grove-form">Посадить дерево в Роще славы</a>
+        </div>
+      </section>
+
+      <section class="grove-promise">
+        <div class="container">
+          <h2>Что мы обещаем семьям</h2>
+          <ul>
+            <li>Каждое дерево имеет табличку с именем и координатами.</li>
+            <li>Мы помогаем с проездом, организацией и поддержкой.</li>
+            <li>Посадка бесплатна. Важно присутствие семьи и желание возвращаться.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="stories">
+        <div class="container">
+          <h2>Истории семей</h2>
+          <div class="story-grid">
+            <article class="story-card">
+              <img src="images/story-grove.svg" alt="Роща славы" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Краснодар · 2024</span>
+                <h3>Роща славы в честь защитников</h3>
+                <p>30 деревьев с именами — живой мемориал для семей участников СВО. Каждая семья возвращается сюда каждую весну.</p>
+                <a class="story-card__link" href="https://www.youtube.com/embed/nCgQDjiotG0" target="_blank" rel="noopener">
+                  Смотреть видео
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="grove-form" id="grove-form">
+        <div class="container grove-form__container">
+          <div>
+            <h2>Подать заявку в Рощу славы</h2>
+            <p>Заполните форму. Куратор свяжется, чтобы согласовать дату и помочь с организацией поездки.</p>
+          </div>
+          <form data-form="grove" novalidate>
+            <div class="form-row">
+              <label for="familyName">Имя семьи</label>
+              <input type="text" id="familyName" name="familyName" placeholder="Фамилия или имя семьи" required />
+            </div>
+            <div class="form-row">
+              <label for="grove-contact">Контактное лицо</label>
+              <input type="text" id="grove-contact" name="contact" placeholder="Имя, кем приходится" required />
+            </div>
+            <div class="form-row">
+              <label for="grove-phone">Телефон</label>
+              <input type="tel" id="grove-phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <div class="form-row">
+              <label for="grove-email">Email</label>
+              <input type="email" id="grove-email" name="email" placeholder="family@example.ru" required />
+            </div>
+            <div class="form-row">
+              <label for="grove-story">История семьи</label>
+              <textarea
+                id="grove-story"
+                name="story"
+                rows="5"
+                placeholder="Расскажите о защитнике, чем важна для вас посадка"
+                required
+              ></textarea>
+            </div>
+            <button class="button button--primary" type="submit">Отправить заявку</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="site-footer__logo" href="index.html">ДеревьЯ</a>
+          <p class="site-footer__description">Проект живых посадок леса, ритуалов и Рощи славы.</p>
+          <p class="site-footer__copy">© 2025 ДеревьЯ</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Контакты</h3>
+          <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@derevya.ru">hello@derevya.ru</a></p>
+          <p><strong>График:</strong> Пн–Пт 10:00–19:00 (Мск)</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Навигация</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="dla-kompaniy.html">Для компаний</a></li>
+            <li><a href="istorii.html">Истории / Кейсы</a></li>
+            <li><a href="rosha-slavy.html">Роща славы</a></li>
+            <li><a href="kontakty.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Мы в соцсетях</h3>
+          <ul class="site-footer__social">
+            <li><a href="https://vk.com" target="_blank" rel="noopener">VK</a></li>
+            <li><a href="https://t.me" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+          <a class="site-footer__policy" href="#">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" type="module"></script>
+  </body>
+</html>
+

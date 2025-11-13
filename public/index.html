@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ДеревьЯ — посадки, ритуалы и Роща славы</title>
+    <meta
+      name="description"
+      content="Покупайте саженцы, участвуйте в посадках, становитесь шефом гектара. Реальные события, живые люди, настоящие леса."
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__container">
+        <a class="site-header__logo" href="index.html">ДеревьЯ</a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false">
+            <span>Меню</span>
+          </button>
+          <ul class="site-nav__list" data-nav-list>
+            <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="dla-kompaniy.html">Для компаний</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="istorii.html">Истории / Кейсы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="rosha-slavy.html">Роща славы</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__cta" href="#participation">Выбрать посадку</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__content">
+          <div>
+            <p class="hero__suptitle">Лес, в который можно вернуться</p>
+            <h1 class="hero__title">Покупай саженцы — сажай лес. Лес, в который можно вернуться.</h1>
+            <p class="hero__subtitle">
+              Живые посадки, реальные люди, ритуалы для семей и компаний. Вместе восстанавливаем леса России.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#participation">Выбрать город и посадку</a>
+              <a class="button button--ghost" href="dla-kompaniy.html">Для компаний</a>
+              <a class="button button--ghost" href="rosha-slavy.html">Роща славы</a>
+            </div>
+          </div>
+          <div class="hero__media">
+            <iframe
+  src="https://www.youtube.com/embed/1AEsJ--OzCo"
+  title="Посадка деревьев с проектом ДеревьЯ"
+  loading="lazy"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="participation" class="participation">
+        <div class="container participation__grid">
+          <div class="participation__intro">
+            <h2>Выберите город и формат участия</h2>
+            <p>Каждый купленный саженец = посаженное дерево</p>
+            <ul>
+              <li>Реальные даты и координаты площадок</li>
+              <li>Профессиональные агрономы и волонтёры на месте</li>
+              <li>Фото, видео и сертификаты после посадки</li>
+              <li>Личный менеджер и напоминания перед событием</li>
+            </ul>
+          </div>
+          <form class="participation__form" data-form="individual" novalidate>
+            <div class="form-row">
+              <label for="city">Город</label>
+              <select id="city" name="city" required>
+                <option value="">Выберите город</option>
+                <option value="Москва">Москва</option>
+                <option value="Санкт-Петербург">Санкт-Петербург</option>
+                <option value="Казань">Казань</option>
+                <option value="Екатеринбург">Екатеринбург</option>
+                <option value="Новосибирск">Новосибирск</option>
+                <option value="Краснодар">Краснодар</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="format">Формат участия</label>
+              <select id="format" name="format" required>
+                <option value="">Выберите формат</option>
+                <option value="standard" data-price="1000" data-min="1">
+                  Частное лицо — покупка саженцев и участие в посадке
+                </option>
+                <option value="manhood" data-price="5000" data-min="1">
+                  Посвящение в мужчины — ритуал отца и сына
+                </option>
+                <option value="wedding" data-price="5000" data-min="1">
+                  Свадебное дерево — посадка в день росписи
+                </option>
+                <option value="grove" data-price="0" data-min="1">Роща славы — посадка памяти</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="seedlings">Количество саженцев</label>
+              <input type="number" id="seedlings" name="seedlings" min="1" value="1" required />
+            </div>
+            <div class="form-row">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="name@example.ru" required />
+            </div>
+            <div class="form-row">
+              <label for="comment">Комментарий</label>
+              <textarea id="comment" name="comment" rows="3" placeholder="Если нужно, оставьте пожелания"></textarea>
+            </div>
+            <input type="hidden" name="totalAmount" value="1000" data-total-input />
+            <div class="form-summary">
+              <p>Итого: <strong data-total>1 000 ₽</strong></p>
+              <p class="form-summary__note">Оплата на площадке или по счёту после подтверждения.</p>
+            </div>
+            <button class="button button--primary" type="submit">Отправить заявку</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="rituals">
+        <div class="container">
+          <h2>Эмоциональные ритуалы</h2>
+          <div class="rituals__grid">
+            <article class="ritual-card" id="manhood">
+              <img class="ritual-card__image" src="images/ritual-manhood.svg" alt="Посвящение в мужчины" />
+              <div class="ritual-card__body">
+                <h3>Посади дерево. Стань мужчиной.</h3>
+                <p class="ritual-card__price">5 000 ₽ — вклад в лес и в характер ребёнка.</p>
+                <p>Мужчина — это не про «бороду отрастил». Это про ответственность.</p>
+                <p>
+                  Один мальчик сажает одно дерево — и в этот момент у него появляется что-то своё: живое, растущее,
+                  зависимое от него.
+                </p>
+                <p>Раз в год мы проводим ритуал посвящения в мужчины. Отец и сын выходят на землю, берут в руки лопаты и сажают дерево.</p>
+                <p>Не в теории, не в «когда-нибудь», а здесь и сейчас.</p>
+                <a class="button button--ghost" href="#participation">Записаться на посвящение</a>
+              </div>
+            </article>
+            <article class="ritual-card" id="wedding">
+              <img class="ritual-card__image" src="images/ritual-wedding.svg" alt="Свадебное дерево" />
+              <div class="ritual-card__body">
+                <h3>Свадебное дерево: вместо очередного букета — корни в земле</h3>
+                <p class="ritual-card__price">5 000 ₽ — ваша традиция, ваш лес, ваш след.</p>
+                <p>Свадьба заканчивается, фото блекнут, торт съели и забыли. Но если в день росписи вы сажаете своё дерево — память становится живой.</p>
+                <p>Каждая семья после ЗАГСа может поехать не в ТЦ, а на свою первую совместную посадку.</p>
+                <p>Дерево растёт вместе с вами: переживает ветра, морозы, засуху. Как и семья: главное — не бросать, ухаживать и возвращаться.</p>
+              <a class="button button--ghost" href="#participation">Посадить семейное дерево</a>
+              </div>
+            </article>
+            <article class="ritual-card" id="grove">
+              <img class="ritual-card__image" src="images/ritual-grove.svg" alt="Роща славы" />
+              <div class="ritual-card__body">
+                <h3>Роща славы. Дерево, которое держит память</h3>
+                <p class="ritual-card__price">Участие бесплатно. Важно присутствие семьи.</p>
+                <p>Есть вещи, которые словами не лечатся. Когда отец на фронте. Когда его уже нет.</p>
+                <p>Мы создаём Рощу славы — живой мемориал, где дети с мамами сажают деревья в честь своих защитников.</p>
+                <p>У каждого дерева — имя. У каждой семьи — место, куда можно приходить, обнимать ствол и говорить то, что не сказано.</p>
+                <a class="button button--ghost" href="rosha-slavy.html">Посадить дерево в Роще славы</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="companies">
+        <div class="container">
+          <div class="companies__intro">
+            <h2>Шефство над лесом для компаний</h2>
+            <p>Выбирайте масштаб участия и получайте статус шефа-гектара.</p>
+            <a class="button" href="dla-kompaniy.html">Подробнее для компаний</a>
+          </div>
+          <div class="tariff-grid">
+            <article class="tariff-card">
+              <h3>1 гектар</h3>
+              <p class="tariff-card__price">по запросу</p>
+              <ul>
+                <li>Сертификат «Шеф одного гектара»</li>
+                <li>Знак в офис, упоминание на сайте</li>
+                <li>Отчёт и фото/видео после посадки</li>
+              </ul>
+              <a class="button button--ghost" href="dla-kompaniy.html#company-form">Оставить заявку</a>
+            </article>
+            <article class="tariff-card">
+              <h3>10 гектаров</h3>
+              <p class="tariff-card__price">по запросу</p>
+              <ul>
+                <li>Корпоративная посадка для команды</li>
+                <li>Личный менеджер и PR-сопровождение</li>
+                <li>Статус «Шеф 10 гектаров»</li>
+              </ul>
+              <a class="button button--ghost" href="dla-kompaniy.html#company-form">Оставить заявку</a>
+            </article>
+            <article class="tariff-card">
+              <h3>100 гектаров</h3>
+              <p class="tariff-card__price">по запросу</p>
+              <ul>
+                <li>Стратегическое партнёрство</li>
+                <li>Ежегодное удвоение площади</li>
+                <li>Совместные кампании и медиа-поддержка</li>
+              </ul>
+              <a class="button button--ghost" href="dla-kompaniy.html#company-form">Оставить заявку</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stories" id="stories">
+        <div class="container">
+          <h2>Истории прошлых посадок</h2>
+          <div class="story-grid">
+            <article class="story-card">
+              <img src="images/story-manhood.svg" alt="Посвящение в мужчины" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Москва · 2024</span>
+                <h3>Посвящение в мужчины в Подмосковье</h3>
+                <p>20 мальчиков и их отцы прошли ритуал. У каждого — своё дерево и координаты, чтобы возвращаться.</p>
+                <a class="story-card__link" href="https://www.youtube.com/embed/d2yJcOxqs30" target="_blank" rel="noopener">
+                  Смотреть видео
+                </a>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="images/story-wedding.svg" alt="Свадебная аллея" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Казань · 2023</span>
+                <h3>Свадебная аллея на берегу Волги</h3>
+                <p>12 семей сразу после ЗАГСа посадили деревья вместо традиционного банкета. Теперь это их место силы.</p>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="images/story-grove.svg" alt="Роща славы" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Краснодар · 2024</span>
+                <h3>Роща славы в честь защитников</h3>
+                <p>30 деревьев с именами — живой мемориал для семей участников СВО. Каждая семья возвращается сюда каждую весну.</p>
+                <a class="story-card__link" href="https://www.youtube.com/embed/nCgQDjiotG0" target="_blank" rel="noopener">
+                  Смотреть видео
+                </a>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="images/story-corporate.svg" alt="IT-компания" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Санкт-Петербург · 2024</span>
+                <h3>IT-компания посадила 1 гектар</h3>
+                <p>HR-отдел искал настоящий тимбилдинг. Теперь у компании — свой гектар и ежегодное удвоение площади.</p>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="images/story-factory.svg" alt="Производственная компания" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Екатеринбург · 2023</span>
+                <h3>Производственная компания — шеф 10 гектаров</h3>
+                <p>Заводская команда вышла на посадку всей сменой. Теперь у них отдельная корпоративная аллея.</p>
+                <a class="story-card__link" href="https://www.youtube.com/embed/9No-FiEInLA" target="_blank" rel="noopener">
+                  Смотреть видео
+                </a>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="images/story-fire.svg" alt="Городская посадка" class="story-card__image" />
+              <div class="story-card__body">
+                <span class="story-card__tag">Новосибирск · 2022</span>
+                <h3>Городская посадка на месте пожара</h3>
+                <p>Волонтёры и жители восстановили выгоревший участок. Саженцы прижились, за ними ухаживают школьники.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="videos">
+        <div class="container">
+          <h2>Видео</h2>
+          <div class="video-grid">
+            <article class="video-card">
+              <iframe
+                src="https://www.youtube.com/embed/kZ6NLdZ6XQI"
+                title="Видео с квадрокоптера: весна 2024"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+              <h3>Видео с квадрокоптера: весна 2024</h3>
+              <p>Как высаживаются гектары леса: вид сверху.</p>
+            </article>
+            <article class="video-card">
+              <iframe
+                src="https://www.youtube.com/embed/1La4QzGeaaQ"
+                title="Сюжет регионального ТВ"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+              <h3>Сюжет регионального ТВ</h3>
+              <p>Телеканал рассказывает о свадебных деревьях и Роще славы.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container">
+          <h2>Почему важно сажать</h2>
+          <div class="stats__grid">
+            <article class="stat-card">
+              <p class="stat-card__value">1 200 000 га</p>
+              <h3 class="stat-card__label">Лес вырубается ежегодно</h3>
+              <p class="stat-card__description">По оценкам Рослесхоза, ежегодная вырубка и гибель лесов в России превышает 1,2 млн гектаров.</p>
+            </article>
+            <article class="stat-card">
+              <p class="stat-card__value">350 000 саженцев</p>
+              <h3 class="stat-card__label">Восстанавливаем лесов вместе</h3>
+              <p class="stat-card__description">Участники и компании уже помогли посадить более 350 тысяч саженцев.</p>
+            </article>
+            <article class="stat-card">
+              <p class="stat-card__value">740 га</p>
+              <h3 class="stat-card__label">Гектаров под шефством</h3>
+              <p class="stat-card__description">Корпоративные партнёры опекают более 740 гектаров молодых лесов.</p>
+            </article>
+            <article class="stat-card">
+              <p class="stat-card__value">18</p>
+              <h3 class="stat-card__label">Города посадок</h3>
+              <p class="stat-card__description">Каждый сезон добавляем новые площадки и возвращаемся на предыдущие.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps">
+        <div class="container">
+          <h2>Как это работает</h2>
+          <div class="step-grid">
+            <article class="step-card">
+              <span class="step-card__number">1</span>
+              <h3>Выбираете город и формат участия</h3>
+              <p>Находите удобную дату, ритуал и количество саженцев.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__number">2</span>
+              <h3>Оплачиваете саженцы или гектар</h3>
+              <p>Получаете подтверждение и доступ в личный кабинет (в разработке).</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__number">3</span>
+              <h3>Получаете приглашение и координаты</h3>
+              <p>Напоминаем о погоде, списке вещей, встречаем на площадке.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__number">4</span>
+              <h3>Сажаете лес и сохраняете память</h3>
+              <p>После посадки отправляем фото, видео, сертификат и координаты.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust">
+        <div class="container trust__grid">
+          <div>
+            <h2>Доверие и гарантии</h2>
+            <h3>Наши партнёры</h3>
+            <ul class="trust__partners">
+              <li><img src="images/partner-green-course.svg" alt="Фонд «Зелёный курс»" /></li>
+              <li><img src="images/partner-forest-min.svg" alt="Министерство лесного хозяйства региона" /></li>
+              <li><img src="images/partner-volunteers.svg" alt="Ассоциация корпоративных волонтёров" /></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Документы</h3>
+            <ul class="trust__docs">
+              <li><a href="#">Устав НКО (PDF)</a></li>
+              <li><a href="#">Политика конфиденциальности</a></li>
+              <li><a href="#">Партнёрское соглашение (пример)</a></li>
+            </ul>
+            <p>Есть вопросы? Напишите нам — ответим в течение дня.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="site-footer__logo" href="index.html">ДеревьЯ</a>
+          <p class="site-footer__description">Проект живых посадок леса, ритуалов и Рощи славы.</p>
+          <p class="site-footer__copy">© 2025 ДеревьЯ</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Контакты</h3>
+          <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@derevya.ru">hello@derevya.ru</a></p>
+          <p><strong>График:</strong> Пн–Пт 10:00–19:00 (Мск)</p>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Навигация</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="dla-kompaniy.html">Для компаний</a></li>
+            <li><a href="istorii.html">Истории / Кейсы</a></li>
+            <li><a href="rosha-slavy.html">Роща славы</a></li>
+            <li><a href="kontakty.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="site-footer__title">Мы в соцсетях</h3>
+          <ul class="site-footer__social">
+            <li><a href="https://vk.com" target="_blank" rel="noopener">VK</a></li>
+            <li><a href="https://t.me" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+          <a class="site-footer__policy" href="#">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" type="module"></script>
+  </body>
+</html>
+

@@ -1,0 +1,35 @@
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="site-footer__logo" href="/">ДеревьЯ</a>
+      <p class="site-footer__description">Проект живых посадок леса, ритуалов и Рощи славы.</p>
+      <p class="site-footer__copy">{{footer.copyright}}</p>
+    </div>
+    <div>
+      <h3 class="site-footer__title">Контакты</h3>
+      <p><strong>Телефон:</strong> <a href="tel:{{contacts.phone}}">{{contacts.phone}}</a></p>
+      <p><strong>Email:</strong> <a href="mailto:{{contacts.email}}">{{contacts.email}}</a></p>
+      <p><strong>График:</strong> {{contacts.schedule}}</p>
+    </div>
+    <div>
+      <h3 class="site-footer__title">Навигация</h3>
+      <ul class="site-footer__links">
+        {{#each menu}}
+          <li><a href="{{this.href}}">{{this.name}}</a></li>
+        {{/each}}
+      </ul>
+    </div>
+    <div>
+      <h3 class="site-footer__title">Мы в соцсетях</h3>
+      <ul class="site-footer__social">
+        {{#each socialLinks}}
+          <li>
+            <a href="{{this.href}}" target="_blank" rel="noopener">{{this.name}}</a>
+          </li>
+        {{/each}}
+      </ul>
+      <a class="site-footer__policy" href="{{footer.policy.href}}">{{footer.policy.name}}</a>
+    </div>
+  </div>
+</footer>
+

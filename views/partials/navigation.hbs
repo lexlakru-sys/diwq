@@ -1,0 +1,19 @@
+<header class="site-header">
+  <div class="container site-header__container">
+    <a class="site-header__logo" href="/">ДеревьЯ</a>
+    <nav class="site-nav" aria-label="Главное меню">
+      <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false">
+        <span>Меню</span>
+      </button>
+      <ul class="site-nav__list" data-nav-list>
+        {{#each menu}}
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="{{this.href}}">{{this.name}}</a>
+          </li>
+        {{/each}}
+      </ul>
+    </nav>
+    <a class="site-header__cta" href="#participation">Выбрать посадку</a>
+  </div>
+</header>
+

@@ -1,0 +1,121 @@
+<section class="page-hero">
+  <div class="container">
+    <h1>{{seo.title}}</h1>
+    {{#each companyOverview.intro}}
+      <p>{{this}}</p>
+    {{/each}}
+    <a class="button" href="#company-form">Оставить заявку</a>
+  </div>
+</section>
+
+<section class="company-details">
+  <div class="container">
+    {{#each companyOverview.bulletSections}}
+      <div class="company-details__block">
+        <h2>{{this.title}}</h2>
+        <ul>
+          {{#each this.items}}
+            <li>{{this}}</li>
+          {{/each}}
+        </ul>
+      </div>
+    {{/each}}
+  </div>
+</section>
+
+<section class="tariffs">
+  <div class="container">
+    <h2>{{companyBlock.tariffsTitle}}</h2>
+    <div class="tariff-grid">
+      {{#each tariffs}}
+        <article class="tariff-card">
+          <h3>{{this.name}}</h3>
+          <p class="tariff-card__price">{{this.price}}</p>
+          <ul>
+            {{#each this.features}}
+              <li>{{this}}</li>
+            {{/each}}
+          </ul>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="stories">
+  <div class="container">
+    <h2>Корпоративные кейсы</h2>
+    <div class="story-grid">
+      {{#each stories}}
+        <article class="story-card">
+          <img src="{{this.image}}" alt="{{this.title}}" class="story-card__image" />
+          <div class="story-card__body">
+            <span class="story-card__tag">{{this.city}} · {{this.year}}</span>
+            <h3>{{this.title}}</h3>
+            <p>{{this.description}}</p>
+            {{#if this.video}}
+              <a class="story-card__link" href="{{this.video}}" target="_blank" rel="noopener">Смотреть видео</a>
+            {{/if}}
+          </div>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <h2>Частые вопросы</h2>
+    <div class="faq__grid">
+      {{#each faqs}}
+        <details class="faq-item">
+          <summary>{{this.question}}</summary>
+          <p>{{this.answer}}</p>
+        </details>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="company-form" id="company-form">
+  <div class="container company-form__container">
+    <div>
+      <h2>Оставить заявку</h2>
+      <p>Заполните форму. Мы свяжемся в течение рабочего дня и подготовим предложение.</p>
+    </div>
+    <form data-form="company" novalidate>
+      <div class="form-row">
+        <label for="company">Компания</label>
+        <input type="text" id="company" name="company" placeholder="Название компании" required />
+      </div>
+      <div class="form-row">
+        <label for="contact">Контактное лицо</label>
+        <input type="text" id="contact" name="contact" placeholder="Имя и должность" required />
+      </div>
+      <div class="form-row">
+        <label for="company-phone">Телефон</label>
+        <input type="tel" id="company-phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+      </div>
+      <div class="form-row">
+        <label for="company-email">Email</label>
+        <input type="email" id="company-email" name="email" placeholder="partner@example.ru" required />
+      </div>
+      <div class="form-row">
+        <label for="tariff">Тариф</label>
+        <select id="tariff" name="tariff" required>
+          <option value="">Выберите тариф</option>
+          {{#each tariffs}}
+            <option value="{{this.id}}">{{this.name}}</option>
+          {{/each}}
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="company-comment">Комментарий</label>
+        <textarea id="company-comment" name="comment" rows="3" placeholder="Расскажите о ваших планах"></textarea>
+      </div>
+      <button class="button button--primary" type="submit">Отправить</button>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
